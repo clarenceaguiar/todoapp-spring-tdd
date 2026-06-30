@@ -11,7 +11,7 @@ public class TaskTest {
         task.setTitle("Estudar Spring");
         task.setDone(true);
 
-        Assertions.assertEquals(task.getTitle(), "Estudar Spring");
+        Assertions.assertEquals("Estudar Spring", task.getTitle());
         Assertions.assertTrue(task.isDone());
     }
 }
